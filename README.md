@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Andres 👋
 
-<!--
-**Johan-C777/Johan-C777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Mechatronics Engineering Student  
+⚙️ Focused on Embedded Systems, IoT and Automation  
+🔌 Working with ESP32, MicroPython and electronics  
+💻 Python • C/C++ • Java
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I'm a Mechatronics Engineering student interested in developing practical solutions through electronics, programming and automation.
+
+I enjoy working on embedded systems, IoT projects and hardware-software integration.
+
+Currently learning and improving my skills in:
+
+- ESP32
+- MicroPython
+- Embedded Systems
+- IoT
+- Electronics
+- Automation
+- Control Systems
+
+---
+
+## 📚 Currently Learning
+
+- ESP32 architecture
+- GPIO
+- PWM
+- ADC & DAC
+- Timers
+- MicroPython
+- Power management
+- Embedded systems programming
+
+---
+
+## 🎯 Current Goals
+
+- Improve my embedded systems knowledge
+- Build a strong engineering project portfolio
+- Develop more IoT and automation projects
+- Improve my programming skills
+
+---
+
+## 📫 Connect with me
+
+GitHub: **@Johan-C777**
+
+---
+
+> Always learning, building and improving. ⚙️
